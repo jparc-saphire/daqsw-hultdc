@@ -1,0 +1,12 @@
+*.root
+*.dat
+*.o
+*.d
+*.a
+*.so
+data/
+Analyzer/data/
+Analyzer/image/
+Analyzer/histo/
+Analyzer/bin/
+*~

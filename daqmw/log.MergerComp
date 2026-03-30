@@ -1,0 +1,30 @@
+Timer constructor
+=================================================
+Port0 (name): .in0
+-------------------------------------------------
+- properties -
+port.port_type: DataInPort
+dataport.data_type: TimedOctetSeq
+dataport.subscription_type: Any
+dataport.dataflow_type: push,pull
+dataport.interface_type: corba_cdr
+-------------------------------------------------
+=================================================
+Port1 (name): .out
+-------------------------------------------------
+- properties -
+port.port_type: DataOutPort
+dataport.data_type: TimedOctetSeq
+dataport.subscription_type: flush,new,periodic
+dataport.dataflow_type: push,pull
+dataport.interface_type: corba_cdr
+-------------------------------------------------
+=================================================
+Port2 (name): .DAQService
+-------------------------------------------------
+I/F name: daq_svc
+I/F type: DAQService
+Polarity: PROVIDED
+- properties -
+port.port_type: CorbaPort
+-------------------------------------------------
